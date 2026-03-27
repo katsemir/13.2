@@ -1,0 +1,54 @@
+sitemap grid label="Smart Grid Analytics" {
+    Frame label="Grid status" {
+        Text item=Grid_Mode valuecolor=["NORMAL"="green", "WARNING"="orange", "DR_ACTIVE"="orange", "CRITICAL"="red", "RECOVERY"="blue"]
+        Text item=Grid_Alert icon="error"
+        Text item=Grid_Event_Code
+        Text item=Grid_Total_Load valuecolor=[>55="red", >46="orange", <=46="green"]
+        Text item=Grid_Load_Window_Avg
+        Text item=Grid_Frequency valuecolor=[<49.2="red", <49.5="orange", >50.5="orange", >50.8="red", >=49.5="green"]
+        Text item=Grid_Frequency_Avg
+        Text item=Grid_Import_Export
+        Text item=Grid_Unbalance_Index
+        Text item=Grid_Max_THD
+        Text item=Grid_Min_Voltage
+        Text item=Grid_Max_Voltage
+        Text item=Grid_Stream_Latency
+        Text item=Grid_Last_Decision
+    }
+
+    Frame label="Control thresholds" {
+        Setpoint item=Grid_Load_Limit minValue=30 maxValue=70 step=2
+        Setpoint item=Grid_Freq_Min minValue=48.5 maxValue=49.8 step=0.1
+        Setpoint item=Grid_Freq_Max minValue=50.2 maxValue=51.0 step=0.1
+        Setpoint item=Grid_Voltage_Min minValue=190 maxValue=220 step=1
+        Setpoint item=Grid_Voltage_Max minValue=240 maxValue=260 step=1
+        Setpoint item=Grid_THD_Limit minValue=3 maxValue=12 step=0.5
+    }
+
+    Frame label="Zone analytics" {
+        Text item=Grid_ZoneA_Load
+        Text item=Grid_ZoneB_Load
+        Text item=Grid_ZoneC_Load
+        Switch item=Grid_Islanding_Suspected mappings=[ON="YES", OFF="NO"]
+    }
+
+    Frame label="Nodes" {
+        Default item=Node1_Power
+        Default item=Node2_Power
+        Default item=Node3_Power
+        Default item=Node4_Power
+        Default item=Node5_Power
+        Default item=Node6_Power
+        Default item=Node1_Status
+        Default item=Node2_Status
+        Default item=Node3_Status
+        Default item=Node4_Status
+        Default item=Node5_Status
+        Default item=Node6_Status
+    }
+
+    Frame label="Emergency management" {
+        Switch item=Emergency_Stop mappings=[ON="STOP NOW", OFF="ARMED"]
+        Switch item=Recovery_Request mappings=[ON="START RECOVERY", OFF="IDLE"]
+    }
+}

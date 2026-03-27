@@ -1,0 +1,9 @@
+Strategies {
+  everyMinute : "0 * * * * ?"
+  everyChange : "everyChange"
+  restoreOnStartup : "restoreOnStartup"
+}
+
+Items {
+  * : strategy = everyChange, everyMinute, restoreOnStartup
+}

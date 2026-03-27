@@ -1,0 +1,12 @@
+2026-03-28 00:51:49.817 [INFO ] [org.openhab.core.Activator          ] - Starting openHAB 4.3.0 (Release Build)
+2026-03-28 00:51:50.037 [WARN ] [ity.CommunityMarketplaceAddonService] - Unable to retrieve marketplace add-ons: java.lang.IllegalStateException: Expected a string but was BEGIN_OBJECT at line 1 column 21211 path $.topic_list.topics[1].tags[0]
+2026-03-28 00:51:50.814 [WARN ] [transform.FileTransformationProvider] - Could not list files in '/openhab/conf/transform', transformation configurations might be missing: /openhab/conf/transform
+2026-03-28 00:51:50.963 [INFO ] [.core.model.lsp.internal.ModelServer] - Started Language Server Protocol (LSP) service on port 5007
+2026-03-28 00:51:51.048 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'things' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-28 00:51:51.049 [WARN ] [.core.internal.folder.FolderObserver] - Directory 'rules' does not exist in '/openhab/conf'. Please check your configuration settings!
+2026-03-28 00:51:51.051 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'grid.sitemap'
+2026-03-28 00:51:51.145 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'mapdb.persist'
+2026-03-28 00:51:51.166 [INFO ] [el.core.internal.ModelRepositoryImpl] - Loading model 'smartgrid.items'
+2026-03-28 00:51:52.770 [WARN ] [.io.rest.auth.internal.TokenResource] - Couldn't find a user with a session matching the provided refresh_token
+2026-03-28 00:51:52.771 [WARN ] [.io.rest.auth.internal.TokenResource] - Token issuing failed: invalid_grant
+2026-03-28 00:51:58.012 [INFO ] [p.auth.internal.AuthorizePageServlet] - First user account created: maxim

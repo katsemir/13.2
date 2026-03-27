@@ -1,0 +1,66 @@
+Group gGrid "Smart Grid"
+Group gNodes "Grid Nodes"
+Group gPower
+Group gVoltage
+Group gTHD
+Group gSwitches
+
+String Grid_Mode "Grid mode [%s]" (gGrid)
+String Grid_Alert "Alert [%s]" (gGrid)
+String Grid_Event_Code "Event code [%s]" (gGrid)
+Number Grid_Total_Load "Total load [%.2f kW]" (gGrid)
+Number Grid_Load_Window_Avg "Load avg(1m) [%.2f kW]" (gGrid)
+Number Grid_Frequency "Frequency [%.2f Hz]" (gGrid)
+Number Grid_Frequency_Avg "Frequency avg(1m) [%.2f Hz]" (gGrid)
+Number Grid_Import_Export "Power flow [%.2f kW]" (gGrid)
+Number Grid_Max_THD "Max THD [%.2f %%]" (gGrid)
+Number Grid_Min_Voltage "Min voltage [%.1f V]" (gGrid)
+Number Grid_Max_Voltage "Max voltage [%.1f V]" (gGrid)
+Number Grid_ZoneA_Load "Zone A load [%.2f kW]" (gGrid)
+Number Grid_ZoneB_Load "Zone B load [%.2f kW]" (gGrid)
+Number Grid_ZoneC_Load "Zone C load [%.2f kW]" (gGrid)
+Number Grid_Unbalance_Index "Zone unbalance [%.2f %%]" (gGrid)
+Switch Grid_Islanding_Suspected "Islanding suspected" (gGrid)
+Number Grid_Stream_Latency "Analytics latency [%.0f ms]" (gGrid)
+Number Grid_Window_Samples "Window samples [%.0f]" (gGrid)
+
+Number Grid_Load_Limit "Demand limit [%.1f kW]" (gGrid)
+Number Grid_Freq_Min "Frequency min [%.2f Hz]" (gGrid)
+Number Grid_Freq_Max "Frequency max [%.2f Hz]" (gGrid)
+Number Grid_Voltage_Min "Voltage min [%.0f V]" (gGrid)
+Number Grid_Voltage_Max "Voltage max [%.0f V]" (gGrid)
+Number Grid_THD_Limit "THD limit [%.1f %%]" (gGrid)
+
+Switch Emergency_Stop "Emergency stop" (gGrid)
+Switch Recovery_Request "Recovery request" (gGrid)
+DateTime Grid_Last_Decision "Last decision [%1$td.%1$tm %1$tH:%1$tM:%1$tS]" (gGrid)
+
+Number Node1_Power "Node 1 Hospital power [%.2f kW]" (gNodes, gPower)
+Number Node1_Voltage "Node 1 Hospital voltage [%.1f V]" (gNodes, gVoltage)
+Number Node1_THD "Node 1 Hospital THD [%.2f %%]" (gNodes, gTHD)
+Switch Node1_Status "Node 1 Hospital enabled" (gNodes, gSwitches)
+
+Number Node2_Power "Node 2 Water Pump power [%.2f kW]" (gNodes, gPower)
+Number Node2_Voltage "Node 2 Water Pump voltage [%.1f V]" (gNodes, gVoltage)
+Number Node2_THD "Node 2 Water Pump THD [%.2f %%]" (gNodes, gTHD)
+Switch Node2_Status "Node 2 Water Pump enabled" (gNodes, gSwitches)
+
+Number Node3_Power "Node 3 Data Center power [%.2f kW]" (gNodes, gPower)
+Number Node3_Voltage "Node 3 Data Center voltage [%.1f V]" (gNodes, gVoltage)
+Number Node3_THD "Node 3 Data Center THD [%.2f %%]" (gNodes, gTHD)
+Switch Node3_Status "Node 3 Data Center enabled" (gNodes, gSwitches)
+
+Number Node4_Power "Node 4 HVAC power [%.2f kW]" (gNodes, gPower)
+Number Node4_Voltage "Node 4 HVAC voltage [%.1f V]" (gNodes, gVoltage)
+Number Node4_THD "Node 4 HVAC THD [%.2f %%]" (gNodes, gTHD)
+Switch Node4_Status "Node 4 HVAC enabled" (gNodes, gSwitches)
+
+Number Node5_Power "Node 5 EV Chargers power [%.2f kW]" (gNodes, gPower)
+Number Node5_Voltage "Node 5 EV Chargers voltage [%.1f V]" (gNodes, gVoltage)
+Number Node5_THD "Node 5 EV Chargers THD [%.2f %%]" (gNodes, gTHD)
+Switch Node5_Status "Node 5 EV Chargers enabled" (gNodes, gSwitches)
+
+Number Node6_Power "Node 6 Street Lighting power [%.2f kW]" (gNodes, gPower)
+Number Node6_Voltage "Node 6 Street Lighting voltage [%.1f V]" (gNodes, gVoltage)
+Number Node6_THD "Node 6 Street Lighting THD [%.2f %%]" (gNodes, gTHD)
+Switch Node6_Status "Node 6 Street Lighting enabled" (gNodes, gSwitches)
